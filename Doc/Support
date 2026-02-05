@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IFC COBie Updater — Support</title>
+  <style>
+    body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; }
+    p, li { line-height: 1.5; }
+    .card { background: #f6f7f8; border-radius: 14px; padding: 16px; }
+    code { background: #eee; padding: 2px 6px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>IFC COBie Updater — Support</h1>
+    <p>If you need help, contact:</p>
+    <div class="card">
+      <p><strong>Email:</strong> <a href="mailto:jamiepward@googlemail.com">jamiepward@googlemail.com</a></p>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+    <ul>
+      <li><strong>What IFC formats are supported?</strong><br/>
+        IFC2x3 and IFC4 COBie data are supported.
+      </li>
+      <li><strong>Why don’t some fields appear?</strong><br/>
+        Some IFCs are missing COBie fields. You can add or correct them in the app and export an updated IFC.
+      </li>
+      <li><strong>Can I add floors if no storeys exist?</strong><br/>
+        Yes. Use the Floors tab to manually add a storey and export.
+      </li>
+      <li><strong>How is my data stored?</strong><br/>
+        Files are processed locally on your device. No upload or cloud service is required.
+      </li>
+      <li><strong>How do I remove my data?</strong><br/>
+        Use <code>Clear Current File</code> or delete the app to remove local data.
+      </li>
+    </ul>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li>If an IFC doesn’t load, try exporting a smaller test file and confirm the IFC is valid.</li>
+      <li>If fields don’t save, ensure you tap <code>Export IFC</code> after editing.</li>
+      <li>For IFC validation issues, include the file and steps in your support request.</li>
+    </ul>
+
+    <h2>When contacting support, please include</h2>
+    <ul>
+      <li>App version and device model</li>
+      <li>IFC source (Revit / Vectorworks / Civil3D / other)</li>
+      <li>Steps to reproduce</li>
+      <li>The IFC file if you can share it</li>
+    </ul>
+  </div>
+</body>
+</html>
